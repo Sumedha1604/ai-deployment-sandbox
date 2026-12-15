@@ -1,0 +1,14 @@
+name: Simulated production deployment
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulated-deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Record simulated deployment
+        run: |
+          echo "Simulated deployment only. No software released."
+          echo "Selected ref: $GITHUB_REF"
